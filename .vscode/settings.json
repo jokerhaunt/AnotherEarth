@@ -1,0 +1,11 @@
+{
+  "files.eol": "\n",
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+  "editor.formatOnSave": false,
+  "editor.rulers": [120],
+  "liveServer.settings.port": 5173,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "search.exclude": { "**/node_modules": true, "**/*.zip": true }
+}
